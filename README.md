@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Izma Mohsin 👋
 
-<!--
-**izmamohsin/izmamohsin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Microbiology & Molecular biology Undergraduate student** exploring **bioinformatics, data analysis and UX design**, and the places where they link together. I like turning biological data into things people like me can actually understand.
 
-Here are some ideas to get you started:
+## What my work is on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Bioinformatics:** protein sequence, structure and function analysis
+- **Data analysis:** cleaning, visualising and interpreting biological datasets
+
+## Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**IL-1β structure–function analysis**] | Sequence → structure → validation → function, with prediction vs experiment |
+
+## Tools I use
+
+`UniProt` `BLAST` `AlphaFold` `SWISS Model` `PSIPRED` `JPred` `SOPMA` `ExPASy ProtParam ` `Emboss Pepstats` `ChimeraX` `FATCAT` `Molprobidity ` `Excel` `InterPro` `GitHub` 
+
+## Currently learning
+
+[QGIS] [
+
+## Contact
+
+[www.linkedin.com/in/izma-mohsin-3644a4307] ·
+
