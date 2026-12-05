@@ -15,7 +15,7 @@
 
 ## Tools I use
 
-`UniProt` `BLAST` `AlphaFold` `SWISS Model` `PSIPRED` `JPred` `SOPMA` `ExPASy ProtParam ` `Emboss Pepstats` `ChimeraX` `FATCAT` `Molprobidity ` `Excel` `InterPro` `GitHub` 
+`UniProt` `BLAST` `AlphaFold` `SWISS Model` `PSIPRED` `JPred` `SOPMA` `Clustal Omega` `ExPASy ProtParam ` `Emboss Pepstats` `ChimeraX` `FATCAT` `Molprobidity ` `Excel` `InterPro` `GitHub` 
 
 ## Currently learning
 
