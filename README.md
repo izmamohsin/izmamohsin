@@ -11,7 +11,7 @@
 
 | Project | What it shows |
 |---|---|
-| [**IL-1β structure–function analysis**] | Sequence → structure → validation → function, with prediction vs experiment |
+| [**IL-1β structure–function analysis**] | Sequence → structure → validation → function, with prediction vs experiment → check conservation across orthologs|
 
 ## Tools I use
 
@@ -19,7 +19,7 @@
 
 ## Currently learning
 
-[QGIS] [
+[QGIS] [ChimeraX] [ArcMap] [Figma] [Endnote] [IBM SPSS]
 
 ## Contact
 
